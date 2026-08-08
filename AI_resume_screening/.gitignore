@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded/generated resume files
+data/resumes/*.pdf
+data/resumes/*.docx
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Model/cache files
+models/
+.cache/
+
+# Secrets
+*.pem
+*.key

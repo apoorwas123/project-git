@@ -1,0 +1,180 @@
+candidate,expected_status,ai_score,resume_text,expected_status_clean,predicted_status,accuracy,precision,recall,f1_score
+Apoorwa_resume final,Review,69.06,"APOORWA SAHU  
+ 
+ Lucknow, Uttar Pradesh  | +91-7307612595  | apoorwasahu456 @gmail.com  | LinkedIn     |         GitHub  
+CAREER OBJECTIVE  
+Aspiring Data Science student with a strong passion for learning and solving real -world problems through data. Eager 
+to gain hands -on experience, contribute to impactful projects, and continuously expand my knowledge while growing 
+as a data professional.  
+TECHNICAL SKILLS  
+• Languages: Java, Python, C, C++  
+• Web Technologies : HTML, CSS  
+• Frameworks: Spring Boot, Django  
+• Databases & Cloud: MySQL, PostgreSQL,  Google Cloud Platform  
+• Data Science: Machine Learning, Data Analysis, Natural Language Processing(NLP), Data Visulization  
+• Tools & Security: Git, GitHub, Power BI , Jupyter Notebook, VS Code, Anaconda  
+• Core Concepts: Object -Oriented Programming (OOP), Data Structures & Algorithms  
+ 
+EDUCATI ON
+ 
+B.Tech in Computer Science & Engineering  Expected 2027  
+Babu Banarasi Das Institute of Technology and Management, Lucknow  GPA: 8.4 / 10  
+Intermediate – Class XII (PCM)  2023  
+Rani Laxmi Bai Memorial School, Lucknow  94.8 % 
+High School – Class X (PCM)  2021  
+Rani Laxmi Bai Memorial School, Lucknow  96%  
+ 
+PROJECTS  
+ 
+Customer Churn Prediction   
+• Built a machine learning model to predict customer churn by analy sing customer demographics, transaction history, and 
+behavioral patterns using classification techniques.  
+• Performed data preprocessing, feature engineering, model training, and evaluation to improve prediction accuracy and identify  
+customers likely to leave . 
+• Generated actionable insights that can help organizations improve customer retention strategies and reduce customer attrition . 
+• Technologies: Python, Scikit -learn, Pandas, NumPy, Matplotlib.  
+Mall Customer Segmentation  
+• Developed a customer segmentation model using the K -Means clustering algorithm to classify customers based on annual 
+income and spending behavio ur. 
+• Conducted exploratory data analysis and visualized customer segments to identify purchasing patterns and support targeted 
+marketing campaigns.  
+• Provided meaningful business insights by identifying distinct customer groups, enabling personalized marketing strategies and  
+improved customer engagement.  
+• Technologies: Python, Scikit -learn, Pandas, NumPy, Matplotlib.  
+Sales Analysis  
+• Performed comprehensive sales data analysis using Python to identify revenue trends, customer purchasing behavio ur, and 
+product performance from large datasets.  
+• Conducted data cleaning, preprocessing, exploratory data analysis (EDA), and visualization to uncover meaningful business 
+insights and support data -driven decision -making.  
+• Applied various Python libraries to analy se sales patterns, evaluate key performance metrics, and present findings through 
+informative visualizations.  
+• Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn.  
+Tesla Stock Price Prediction using LSTM  
+• Developed a deep learning model using Long Short -Term Memory (LSTM) networks to predict Tesla stock prices by analy sing 
+historical stock market data and time -series patterns.  
+• Performed data preprocessing, feature scaling, sequence generation, model training, and evaluation to improve prediction 
+accuracy and visualize actual versus predicted stock prices  
+• Leveraged time -series forecasting techniques to analy se market trends and generate reliable stock price predictions for future 
+investment insights.  
+• Technologies: Python, TensorFlow/Keras, LSTM, Pandas, NumPy, Matplotlib, Scikit -learn  
+ 
+SOFT SKILLS  
+Communication, Problem Solving, Teamwork, Time Management, Leadershi p, Creative Thinking, Public Speaking, Interpersonal  
+Skills.  
+ 
+  CERTIFICATIONS   
+• Data Structures & Algorithms in Python - Infosys  2025  
+• Soft Skill Program – Learnovate Enterprises  2025  
+ 
+",Review,Review,1.0,1.0,1.0,1.0
+Apoorwa_resume,Review,61.6,"APOORWA SAHU
+
+	Lucknow, Uttar Pradesh	|	+91-7307612595	|	apoorwasahu456@gmail.com	|	LinkedIn	    |         GitHub
+CAREER OBJECTIVE
+Aspiring Data Science student with a strong passion for learning and solving real-world problems through data. Eager to gain hands-on experience, contribute to impactful projects, and continuously expand my knowledge while growing as a data professional.
+TECHNICAL SKILLS
+Languages: Java, Python, C, C++ 
+Web Technologies: HTML, CSS
+Frameworks: Spring Boot, Django
+Databases & Cloud: MySQL, PostgreSQL, Google Cloud Platform
+Data Science: Machine Learning, Data Analysis, Natural Language Processing(NLP), Data Visulization
+Tools & Security: Git, GitHub, Power BI , Jupyter Notebook, VS Code, Anaconda
+Core Concepts: Object-Oriented Programming (OOP), Data Structures & Algorithms
+
+EDUCATION
+
+PROJECTS
+
+Customer Churn Prediction	
+Built a machine learning model to predict customer churn by analysing customer demographics, transaction history, and behavioral patterns using classification techniques.
+Performed data preprocessing, feature engineering, model training, and evaluation to improve prediction accuracy and identify customers likely to leave.
+Generated actionable insights that can help organizations improve customer retention strategies and reduce customer attrition.
+Technologies: Python, Scikit-learn, Pandas, NumPy, Matplotlib.
+Mall Customer Segmentation
+Developed a customer segmentation model using the K-Means clustering algorithm to classify customers based on annual income and spending behaviour.
+Conducted exploratory data analysis and visualized customer segments to identify purchasing patterns and support targeted marketing campaigns.
+Provided meaningful business insights by identifying distinct customer groups, enabling personalized marketing strategies and improved customer engagement.
+Technologies: Python, Scikit-learn, Pandas, NumPy, Matplotlib.
+Sales Analysis
+Performed comprehensive sales data analysis using Python to identify revenue trends, customer purchasing behaviour, and product performance from large datasets.
+Conducted data cleaning, preprocessing, exploratory data analysis (EDA), and visualization to uncover meaningful business insights and support data-driven decision-making.
+Applied various Python libraries to analyse sales patterns, evaluate key performance metrics, and present findings through informative visualizations.
+Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn.
+Tesla Stock Price Prediction using LSTM
+Developed a deep learning model using Long Short-Term Memory (LSTM) networks to predict Tesla stock prices by analysing historical stock market data and time-series patterns.
+Performed data preprocessing, feature scaling, sequence generation, model training, and evaluation to improve prediction accuracy and visualize actual versus predicted stock prices
+Leveraged time-series forecasting techniques to analyse market trends and generate reliable stock price predictions for future investment insights.
+Technologies: Python, TensorFlow/Keras, LSTM, Pandas, NumPy, Matplotlib, Scikit-learn
+
+SOFT SKILLS
+Communication, Problem Solving, Teamwork, Time Management, Leadership, Creative Thinking, Public Speaking, Interpersonal
+Skills.
+
+
+",Review,Review,1.0,1.0,1.0,1.0
+akarsh_resume,Not Shortlisted,42.13,"Akarsh Goel  +91-9569190098  
+Roll No.: 2023021208                                                                                                           akarshgoel333@gmail.com  
+B.Tech.         2023021208@mmmut.ac.in  
+Computer Science & Engineering  
+Madan Mohan Malaviya University of Technology, Gorakhpur  
+  
+Education:  
+• Madan Mohan Malaviya University of Technology, Gorakhpur  
+ B.Tech in Computer Science & Engineering  
+• Nalanda Public Inter College  
+    UP Board, Uttar Pradesh  
+• Bright Start Convent School  
+    UP Board, Uttar Pradesh  
+Experience:                 GitHub   
+              LinkedIn   
+  
+                        2023 -27  
+                       CGPA: 8.55  
+2022  
+               Percentage: 83%  
+2020           Percentage: 
+86.83%  
+  
+• Web Developer Intern - arcAI.engineer  [Offer  Letter ]                                                                        May 2026 -July 2026  
+API Performance, System Architecture, Production Web Systems   
+– Engineered reusable React and Next.js UI components adopted across multiple production applications, improving code 
+maintainability and ensuring a consistent user interface.  
+– Optimized Three.js rendering by reducing unnecessary re -renders and GPU -intensive operations, delivering smoother 3D 
+interactions and improved rendering performance.  
+– Enhanced backend performance by optimizing database schemas and indexing frequently accessed queries, reducing response 
+time for high -traffic API endpoints.  
+Projects:    
+•  AI Trip Planner – WorldWise                                                                                                               June 2026 - present 
+Developed a budget -friendly AI -powered trip planner with location -based map features and secure authentication.  
+– Tools & technologies used: MERN, Tailwind CSS, Google Cloud Console, Leaflet, JWT – Developed location -based trip 
+planning features using Leaflet and Google Cloud services.  
+– Built secure login and authorization using JWT and Express middleware.  
+– Integrated frontend and backend APIs for itinerary generation and user management.  
+• Medico ChatBot - Medical Health Assistance Platform  [Link ]                                                                  January 2026 
+Developed a responsive React -based healthcare platform integrating the Gemini API to deliver AI -powered conversational assistance .  
+– Tools & technologies used: React, Gemini 2.0 flash, CSS, Bootstrap, Material UI  
+– Built an intelligent medical chatbot using prompt engineering techniques to provide contextual health guidance and improve 
+user engagement.  
+– Designed interactive wellness features including mood tracking, digital journaling, and guided breathing sessions to enhance 
+the overall user experience.  
+  
+Skills:  
+ 
+Languages : C, C++ , JavaScript  
+Developer Tools : Git, GitHub, VS Code, Postman  
+Frameworks : React.js, Node.js, Express.js, Tailwind CSS  
+Cloud/Databases: MongoDB, MySQL, PostgreSQL, Firebase, Supabase  
+Soft Skills : Leadership, Team Collaboration, Problem Solving, Communication  
+Coursework : Data Structures & Algorithms (DSA), Object -Oriented Programming (OOPs), Database Management Systems  
+(DBMS), Operating System (OS), Computer Networks (CN), Software Engineering, Web Development  
+Areas of Interest : Data Structures and Algorithms, Competitive Programming, Problem Solving and Logical Reasoning  
+
+Achievements:    
+• CodeChef  3★ coder with a rating of 1692.                                                                                                         2024 -
+present   
+• Codeforces  Pupil with a rating of 1255.                                                                                                             2024 -
+present    
+• Solved 500+ DSA problems across multiple platforms.                                                                                                2024 -present   
+• Qualified for Google BigCode  Round 3, ranking among the top 1.5K candidates nationwide.                                      April 2026   
+  
+",Not Shortlisted,Not Shortlisted,1.0,1.0,1.0,1.0

@@ -1,0 +1,7 @@
+get http:/localhost:8080/api/greetings
+
+post http://localhost:8080/api/greetings
+Content-Type: application/json
+{ 
+"message":"Testing RESTful web services using Springboot"
+}

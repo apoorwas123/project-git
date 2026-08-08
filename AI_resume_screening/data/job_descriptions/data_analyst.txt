@@ -1,0 +1,19 @@
+Data Analyst
+
+We are looking for a Data Analyst who can analyze large
+datasets and create meaningful business insights.
+
+Requirements:
+
+Strong knowledge of Python and SQL.
+Experience with Excel and Power BI.
+Knowledge of data visualization.
+Knowledge of statistics and machine learning.
+Experience with Pandas and NumPy.
+Good analytical and communication skills.
+
+Preferred:
+
+Experience with Tableau.
+Knowledge of MySQL.
+Knowledge of data science and NLP.

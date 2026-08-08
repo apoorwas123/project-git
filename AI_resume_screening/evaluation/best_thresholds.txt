@@ -1,0 +1,6 @@
+Shortlisted threshold: 70
+Review threshold: 45
+Accuracy: 100.00%
+Precision: 100.00%
+Recall: 100.00%
+F1 Score: 100.00%
